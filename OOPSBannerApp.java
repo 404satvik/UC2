@@ -1,21 +1,29 @@
-
 /**
  * OOPSBannerApp
  * 
- * Use Case 1 (UC1): Print literal text "OOPS" to the console.
+ * UC2: Print "OOPS" as ASCII Banner using manual print statements.
  * 
  * @author Cheenu Mummurthy
- * @version 1.0
+ * @version 2.0
  */
 public class OOPSBannerApp {
 
-    /**
-     * Main method - Entry point of the application.
-     * Prints OOPS to console.
-     * 
-     * @param args Command line arguments
-     */
     public static void main(String[] args) {
-        System.out.println("OOPS");
+
+        System.out.println(" *****    *****    ******    ***** ");
+        
+
+        System.out.println("*     *  *     *  *     *  *     *");
+        
+
+        System.out.println("*     *  *     *  *     *  *      ");
+        
+        System.out.println("*     *  *     *  ******     ***** ");
+        
+        System.out.println("*     *  *     *  *               *");
+        
+        System.out.println("*     *  *     *  *         *     *");
+        
+        System.out.println(" *****    *****   *          ***** ");
     }
 }
